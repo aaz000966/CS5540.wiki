@@ -6,6 +6,8 @@ At the start, let's have a look at the tweets collected as a single Json file th
 
 ![tweets](https://raw.githubusercontent.com/aaz000966/CS5540/master/Documents/Annotation%202019-09-15%20110600.png)
 
+tweets jason file link: https://drive.google.com/file/d/1lfcBntP2U4oKjIIXWVUAPN2gw2wNt5qq/view?usp=sharing
+
 As a second task, we had to extract the URLs and hashtags from this Json file. We did that using python 
 
 ![](https://raw.githubusercontent.com/aaz000966/CS5540/master/Documents/Annotation%202019-09-15%20111156.png)
